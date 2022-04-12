@@ -1,5 +1,6 @@
-
-- roslaunch rplidar_ros view_rplidar.launch
-- rosbag record -a
-- CTRL + C
 - New Terminal: CTRL + ALT + T
+- roslaunch rplidar_ros view_rplidar.launch
+- New Terminal: CTRL + ALT + T
+- cd ~/Desktop/christian_datalogs/
+- rosbag record -a
+- When Finished: CTRL + C
