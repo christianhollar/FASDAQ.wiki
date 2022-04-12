@@ -2,3 +2,5 @@
 - rostopic echo -p /scan > ~/scantest.txt
 - rostopic list
 - rosbag record -a
+- ls -lah
+- rqt_bag name
