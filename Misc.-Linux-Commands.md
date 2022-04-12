@@ -1,0 +1,4 @@
+- rostopic echo /scan
+- rostopic echo -p /scan > ~/scantest.txt
+- rostopic list
+- rosbag record -a
