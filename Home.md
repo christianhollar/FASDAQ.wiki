@@ -1,1 +1,1 @@
-Welcome to the FASDAQ wiki!
+# How to get started! #
