@@ -1,4 +1,6 @@
-# Navigate to ROS to FASDAQ PKG: #
+Navigate to ROS to FASDAQ PKG:
+$ roscd
+$ cd ../src/fasdaq
 
 Initial Git Commands:
 - git init
