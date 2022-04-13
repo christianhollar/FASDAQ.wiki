@@ -2,9 +2,7 @@
 
 #### Navigate to ROS to FASDAQ PKG: ####
 ```
--$ roscd
-```
-```
+$ roscd
 $ cd ../src/fasdaq
 ```
 #### Initial Git Commands: ####
