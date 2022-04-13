@@ -1,9 +1,12 @@
 ## Outdated Lenovo Thinkpad Tutorial ##
 
 #### Navigate to ROS to FASDAQ PKG: ####
+```
 -$ roscd
--$ cd ../src/fasdaq
-
+```
+```
+$ cd ../src/fasdaq
+```
 #### Initial Git Commands: ####
 - git init
 - git remote set-url origin https://\<Personal Access Token\>@github.com/christianhollar/FASDAQ.git 
