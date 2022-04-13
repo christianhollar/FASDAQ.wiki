@@ -6,13 +6,14 @@ $ roscd
 $ cd ../src/fasdaq
 ```
 #### Initial Git Commands: ####
-- git init
-- git remote set-url origin https://\<Personal Access Token\>@github.com/christianhollar/FASDAQ.git 
-  - Replace "\<Personal Access Token\>" with Personal Access Token Generated Below
-- git add .
-- git commit -m "Message of Choice"
-- git push origin main
-
+```
+$ git init
+$ git remote set-url origin https://\<Personal Access Token\>@github.com/christianhollar/FASDAQ.git 
+  # Replace "\<Personal Access Token\>" with Personal Access Token Generated Below
+$ git add .
+$ git commit -m "Message of Choice"
+$ git push origin main
+```
 #### Personal Access Token Generation: ####
 - Login to github.com
 - Click profile icon in the top right corner. 
