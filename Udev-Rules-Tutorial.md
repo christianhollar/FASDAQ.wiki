@@ -10,33 +10,40 @@ Udev rules are located in two places:
 The /user/lib/udev/rules.d directory is used for system-installed rules. The /etc/udev/rules.d directory is for custom-made rules. Therefore, our Udev rules will be created within /etc/udev/rules.d.
 
 First, navigate to the customs rules directory:
-
+```
 $ cd /etc/udev/rules.d
-
+```
 Check what rules are already within the directory:
-
+```
 $ ls
-
+```
 If not available, create a rules file named: 99-local.rules
+```
 
+```
 Open the rules file:
-
+```
 $ sudo nano /etc/udev/rules.d/99-local.rules
-
+```
 
 LIDAR: 
+```
 $ udevadm info --attribute-walk --path=/sys/bus/usb-serial/devices/ttyUSB0
+```
 Output:
 
-
+```
 $ sudo nano /etc/udev/rules.d/99-local.rules
+```
 Arduino (IMU): 
+```
 $ udevadm info --attribute-walk --path=/sys/bus/usb-serial/devices/ttyACM0
+```
 Output:
 
-
+```
 $ sudo nano /etc/udev/rules.d/99-local.rules
-
+```
 Additional Documentation:
 - Professor Brown
   - https://github.com/Alexanderallenbrown/MotionBase/wiki/Scratch-Page
