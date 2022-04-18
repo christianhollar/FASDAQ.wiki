@@ -9,6 +9,10 @@
 #### Navigate to ROS to FASDAQ PKG: ####
 ```
 $ roscd
+```
+```console
+~/catkin_ws/devel$
+```
 $ cd ../src/fasdaq
 ```
 #### Initial Git Commands: ####
