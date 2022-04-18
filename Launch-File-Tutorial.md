@@ -21,6 +21,11 @@ So you would write:
 It's important to note that the ```name = "GPS"``` is of the user's choice. 
 
 Launch:
+```
+include file = "$(find pkg-name)/path/filename.xml"
+```
+Currently, a launch file under the name ```testLaunch.launch```, is located at:
+ ```~catkin_ws/src/fasdaq/launch/testLaunch.launch```
 
 
 You can do much more with this. For right now, however, this is as 
