@@ -21,14 +21,21 @@ So you would write:
 It's important to note that the ```name = "GPS"``` is of the user's choice. 
 
 Launch:
+
 ```
 include file = "$(find pkg-name)/path/filename.xml"
 ```
+
 Currently, a launch file under the name ```testLaunch.launch```, is located at:
+
  ```~catkin_ws/src/fasdaq/launch/testLaunch.launch```
+
 If we wanted to include it in a launch file, we would add:
+
 ```<include file = "$(find fasdaq)/launch/testLaunch.launch" /> ```
+
 The fasdaq subsystem also uses a LIDAR package built into ROS. The package name is ```rplidar_ros```, and it includes the launch file ```view_rplidar.launch```. So our launch file includes:
+
 ```<include file = "$(find rplidar_ros)/launch/view_rplidar.launch" /> ```
 
 You can do much more with this. For right now, however, this is as 
