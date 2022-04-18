@@ -7,19 +7,19 @@
 ## Outdated Lenovo Thinkpad Tutorial ##
 
 #### Navigate to ROS to FASDAQ PKG: ####
-
+You write:
 ```
 $ roscd
 ```
-
+Output:
 ```console
 ~/catkin_ws/devel$
 ```
-
+You write:
 ```
 $ cd ../src/fasdaq/
 ```
-
+Output:
 ```console
 ~/catkin_ws/src/fasdaq$
 ```
