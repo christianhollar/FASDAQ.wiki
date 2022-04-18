@@ -21,6 +21,7 @@ So you would write:
 ```
 <node pkg = "fasdaq" type = "node_GPS.py" name = "GPS">
 ```
+
 It's important to note that the ```name = "GPS"``` is of the user's choice. 
 
 Launch:
@@ -39,7 +40,7 @@ If we wanted to include it in a launch file, we would add:
 
 ```
 <include file = "$(find fasdaq)/launch/testLaunch.launch" />
- ```
+```
 
 The fasdaq subsystem also uses a LIDAR package built into ROS. The package name is ```rplidar_ros```, and it includes the launch file ```view_rplidar.launch```. So our launch file includes:
 
