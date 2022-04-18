@@ -52,6 +52,6 @@ The fasdaq subsystem also uses a LIDAR package built into ROS. The package name 
 You can do much more with this. For right now, however, this is covers what is utilized by FASDAQ.
 
 Additional Documentation:
-roslaunch: https://wiki.ros.org/roslaunch
-XML: https://wiki.ros.org/roslaunch/XML
-Include Launch File: https://wiki.ros.org/roslaunch/XML/include
+roslaunch: https://wiki.ros.org/roslaunch   
+XML: https://wiki.ros.org/roslaunch/XML  
+Include Launch File: https://wiki.ros.org/roslaunch/XML/include  
