@@ -1,7 +1,7 @@
-#FASDAQ:#
-##Introduction##
+# FASDAQ: #
+## Introduction ##
 
-###Objectives and Purpose:###
+### Objectives and Purpose: ###
 
 The FASDAQ subsystem is responsible for the high speed data acquisition necessary in improving the performance of the Lafayette College Formula Hybrid Vehicle. The purpose of this experiment is to demonstrate the value of this subsystem by simultaneously performing data acquisition alongside standardized vehicle dynamics evaluations.  
 
@@ -13,7 +13,7 @@ The experiment will include five separate industry standard passenger vehicle dy
 
 The data collected will be compared to theoretical data generated from CarSim, a vehicle performance simulator software program. MATLAB also provides simulations specific to the chosen tests. 
 
-###Equipment Required: ###
+### Equipment Required: ###
 
 - GPS: BN-220 Dual GPS Glonass Module Navigation TTL Level 9600bps and GPS Passive Antenna for Arduino Raspberry Pi Pixhawk F3 CC3D Betaflight F4 Flight Control Geekstory
 - Microcontroller: Teyleten Robot Pro Micro Atmega32U4 5V 16MHz Module Board Micro USB Pro Micro Development Board Microcontroller
@@ -21,9 +21,9 @@ The data collected will be compared to theoretical data generated from CarSim, a
 - Meerkat Mini PC
 - Car
 
-##Experimental Design(s):##
+## Experimental Design(s): ##
 
-###Formula Hybrid Events:###
+### Formula Hybrid Events: ###
 
 Formula Hybrid Events
 
@@ -80,7 +80,7 @@ The Acceleration event is essentially the same as the Acceleration 0 - Top Speed
 Stopping Distance at Straight-Line Braking with ABS Test Design:
 The autocross event references braking as a factor under evaluation. The industry standard braking evaluation examination, according to ISO 21994, is this specific test.
 
-##Procedure (Steps):##
+## Procedure (Steps): ##
 
 FASDAQ Assembly Procedure:
 Video Demonstration Provided
