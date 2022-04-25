@@ -41,3 +41,5 @@ Lastly, publish the message to the topic:
 'pub.publish(msg)'
 
 ## List of Measurements ##
+- Speed in Knots: This is the seventh term of the $GPRMC sentence. In order to calculate the longitudinal and latitudinal velocity, the vehicle velocity must be known. 
+
