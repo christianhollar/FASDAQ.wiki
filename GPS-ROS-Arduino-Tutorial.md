@@ -6,6 +6,9 @@ Current GPS Sensor:
 ![image](https://user-images.githubusercontent.com/79064222/165119599-afc0c43a-4cb3-4ca4-87f4-654b9887ddcd.png)
 
 The String output comes in NMEA sentences.
+## Arduino Tutorial ##
+
+
 
 ## Node Tutorial ##
 
@@ -40,6 +43,21 @@ float() is called casting which essentially converts the velocity String data in
 Lastly, publish the message to the topic:
 'pub.publish(msg)'
 
+Altogether:
+```
+# For this example, the list name is currentSentence.
+# For this example, the topic is /Vehicle_Velocity
+arduino = serial.Serial('ARDUINO_LOCATION',9600)
+ROSPY.INIT_NODE('ARDUINO_NOD
+
+if "GPRMC" in 
+    if(currentSentence[7] != null):
+        pub = rospy.Publisher('/Vehicle_Velocity',Float32,queue_size = 1)
+        msg = Float32()
+        msg.data = float(currentSentence[7])
+        pub.publish(msg)
+
+```
 ## List of Measurements ##
 - Speed in Knots: This is the seventh term of the $GPRMC sentence. In order to calculate the longitudinal and latitudinal velocity, the vehicle velocity must be known. 
 
