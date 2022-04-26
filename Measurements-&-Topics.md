@@ -3,7 +3,7 @@
 ## Raw Measurements ##
 
 ### GPS ###
-**Format:
+**Format:  
 <NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
 
 Velocity: $GPRMC 7
