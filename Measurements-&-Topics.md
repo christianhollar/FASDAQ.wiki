@@ -16,11 +16,11 @@ This page has been split into two types of measurements: Raw & Derived. Raw meas
 
 ### GPS ###
 **Format:  
-<NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
+* <NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
 
-Velocity: $GPRMC 7
+* Velocity: $GPRMC 7
 
-Course: $GPRMC 8
+* Course: $GPRMC 8
 
 ### IMU ###
 **Format:** 
