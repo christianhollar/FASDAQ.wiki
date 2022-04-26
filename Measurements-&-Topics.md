@@ -14,25 +14,25 @@ Course: $GPRMC 8
 **Format: 
 <NAME_OF_MEASUREMENT `Code_Snippet`>**
 
-Longitudinal Acceleration `Acc.x()`
-- Topic: /Acc_X  
+*Longitudinal Acceleration `Acc.x()`
+  * Topic: /Acc_X  
 
-Lateral Acceleration `Acc.y()`
-- Topic: /Acc_Y
+* Lateral Acceleration `Acc.y()`
+  * Topic: /Acc_Y
 
-Roll Velocity `gyro.x()`
-- Topic: /Gyro_X
+* Roll Velocity `gyro.x()`
+  * Topic: /Gyro_X
 
-Pitch Velocity `gyro.y()`
-- Topic: /Gyro_Y
+* Pitch Velocity `gyro.y()`
+  * Topic: /Gyro_Y
 
-Yaw Velocity `gyro.z()`
-- Topic: /Gyro_Z
+* Yaw Velocity `gyro.z()`
+  * Topic: /Gyro_Z
 
-Roll Angle `euler.x()`
-- Topic: /Euler_X
+* Roll Angle `euler.x()`
+  * Topic: /Euler_X
 
-Pitch Angle `euler.y()`
+* Pitch Angle `euler.y()`
 - Topic: /Euler_Y
 
 Yaw Angle `euler.z()`
