@@ -2,14 +2,14 @@
 
 ## Raw Measurements ##
 
-#### GPS ####
+### GPS ###
 **FORMATTING: <NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
 
 Velocity: $GPRMC 7
 
 Course: $GPRMC 8
 
-#### IMU ####
+### IMU ###
 Longitudinal Acceleration `Acc.x()`
 - Topic: /Acc_X  
 
@@ -37,7 +37,7 @@ Yaw Angle `euler.z()`
 Heading `-event.orientation.x`
 - Topic: /Heading
 
-#### String Pots ####
+### String Pots ###
 Steering-Wheel Angle
 
 ## Derived Measurements ##
