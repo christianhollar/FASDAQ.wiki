@@ -9,21 +9,29 @@ Course: GPS $GPRMC 8
 
 #### IMU ####
 Longitudinal Acceleration `Acc.x()`
-- Topic: /Acc_X
+- Topic: /Acc_X  
+
 Lateral Acceleration `Acc.y()`
 - Topic: /Acc_Y
+
 Roll Velocity 'gyro.x()'
 - Topic: /Gyro_X
+
 Pitch Velocity 'gyro.y()'
 - Topic: /Gyro_Y
+
 Yaw Velocity 'gyro.z()'
 - Topic: /Gyro_Z
+
 Roll Angle 'euler.x()'
 - Topic: /Euler_X
+
 Pitch Angle 'euler.y()'
 - Topic: /Euler_Y
+
 Yaw Angle 'euler.z()'
 - Topic: /Euler_Z
+
 Heading '-event.orientation.x'
 - Topic: /Heading
 
