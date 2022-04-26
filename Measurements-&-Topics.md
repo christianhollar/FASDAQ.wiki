@@ -3,9 +3,10 @@
 ## Raw Measurements ##
 
 #### GPS ####
-Velocity: GPS $GPRMC 7
+** FORMATTING: <NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX> **
+Velocity: $GPRMC 7
 
-Course: GPS $GPRMC 8
+Course: $GPRMC 8
 
 #### IMU ####
 Longitudinal Acceleration `Acc.x()`
