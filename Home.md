@@ -11,7 +11,7 @@ Where do we acquire data from? The sensors we acquire data from are: the BNO055/
 #### Step 1 ####
 The first thing you should do is install ROS on the Meerkat or any other Linux PC of your choice. Hopefully, the Meerkat or other Linux PC already has ROS on it so you can skip this step.
 
-#### Step 2 ####
+#### Step 2: Acquire Data ####
 Next, let's actually acquire the data from the sensors. 
 1. Open Arduino. If not installed, download it from [here](https://www.arduino.cc/en/software).
 2. Open one of the Arduino files within the FASDAQ package located within this file path: `~/catkin_ws/src/fasdaq/arduino/`
@@ -23,11 +23,11 @@ GPS Sensor Image Link
 4. Connect the corresponding sensor to the PC by plugging a USB-Micro cord into the micro port on the Arduino Micro and USB port on the PC. 
 5. Click tools. Click board and select the recommended board which will most likely be Arduino Leonardo. Click port and select your sensor. 
 
-#### Step 3 ####
+#### Step 3: Publish Data to a Topic ####
 Now, let's pull the data from the sensor and publish it to a topic using a publisher node. 
 
 
-#### Step 4 ####
+#### Step 4: Visualize Data ####
 Visualize the data using the rqt GUI. 
 1. Open a new terminal window (Ctrl+Alt+T) and type:
 ```$ roscore```
