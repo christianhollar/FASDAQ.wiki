@@ -4,8 +4,7 @@
 
 ### GPS ###
 **Format: 
-<NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>
-**
+<NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
 
 Velocity: $GPRMC 7
 
@@ -13,8 +12,8 @@ Course: $GPRMC 8
 
 ### IMU ###
 **Format: 
-<NAME_OF_MEASUREMENT `Code_Snippet`>
-**
+<NAME_OF_MEASUREMENT `Code_Snippet`>**
+
 Longitudinal Acceleration `Acc.x()`
 - Topic: /Acc_X  
 
