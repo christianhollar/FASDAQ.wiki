@@ -3,7 +3,7 @@
 ## Raw Measurements ##
 
 ### GPS ###
-**Format: 
+**Format:
 <NAME_OF_MEASUREMENT: $NMEA_SENTENCE INDEX>**
 
 Velocity: $GPRMC 7
@@ -11,7 +11,7 @@ Velocity: $GPRMC 7
 Course: $GPRMC 8
 
 ### IMU ###
-**Format: 
+**Format:** 
 * <NAME_OF_MEASUREMENT> `<CODE_SNIPPET>`
   * Topic: <TOPIC_NAME>
 
