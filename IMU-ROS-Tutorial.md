@@ -1,5 +1,7 @@
 ## BNO055 ##
 
+![BNO055 Image](https://cdn-learn.adafruit.com/assets/assets/000/024/585/medium800/sensors_2472_top_ORIG.jpg?1429638074)
+
 ## Arduino Pro Micro ##
 
 ![Arduino Pro Micro Image](https://cdn.bodanius.com/media/1/103103425_Arduino-pro-micro-5V-16MHz_x.png)
