@@ -14,7 +14,7 @@ Course: $GPRMC 8
 **Format: 
 <NAME_OF_MEASUREMENT `Code_Snippet`>**
 
-*Longitudinal Acceleration `Acc.x()`
+* Longitudinal Acceleration `Acc.x()`
   * Topic: /Acc_X  
 
 * Lateral Acceleration `Acc.y()`
@@ -33,16 +33,16 @@ Course: $GPRMC 8
   * Topic: /Euler_X
 
 * Pitch Angle `euler.y()`
-- Topic: /Euler_Y
+  * Topic: /Euler_Y
 
-Yaw Angle `euler.z()`
-- Topic: /Euler_Z
+* Yaw Angle `euler.z()`
+  * Topic: /Euler_Z
 
-Heading `-event.orientation.x`
-- Topic: /Heading
+* Heading `-event.orientation.x`
+  * Topic: /Heading
 
 ### String Pots ###
-Steering-Wheel Angle
+* Steering-Wheel Angle
 
 ## Derived Measurements ##
 
