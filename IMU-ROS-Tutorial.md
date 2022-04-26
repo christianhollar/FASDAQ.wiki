@@ -9,7 +9,7 @@
 ## Wiring ##
 Currently, the team is retrieving data from the BNO055 through an Arduino Pro Micro. Connections are as followed:
 
-The Vin pin on the BNO055 should be connected to the VCC pin on the Arduino Pro Micro.
-The GND (Ground) pin on the BNO055 should be connected to the GND pin on the Arduino Pro Micro.
-The SCL pin on the BNO055 should connect to the 3 pin on the Arduino Pro Micro.
-The SDA pin should on the BNO055. connect to the 2 pin on the Arduino Pro Micro. 
+The Vin pin on the BNO055 should be connected to the VCC pin on the Arduino Pro Micro.  
+The GND (Ground) pin on the BNO055 should be connected to the GND pin on the Arduino Pro Micro.  
+The SCL pin on the BNO055 should connect to the 3 pin on the Arduino Pro Micro.  
+The SDA pin should on the BNO055. connect to the 2 pin on the Arduino Pro Micro.  
