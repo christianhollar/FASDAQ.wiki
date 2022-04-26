@@ -8,9 +8,9 @@ Velocity: GPS $GPRMC 7
 Course: GPS $GPRMC 8
 
 #### IMU ####
-Longitudinal Acceleration 'Acc.x()'
+Longitudinal Acceleration `Acc.x()`
 - Topic: /Acc_X
-Lateral Acceleration 'Acc.y()'
+Lateral Acceleration `Acc.y()`
 - Topic: /Acc_Y
 Roll Velocity 'gyro.x()'
 - Topic: /Gyro_X
@@ -33,14 +33,14 @@ Steering-Wheel Angle
 ## Derived Measurements ##
 
 Longitudinal Velocity
-Velocity: GPS $GPRMC 7
-Course: GPS $GPRMC 8
-Heading: IMU '-event.orientation.x'
+Velocity: GPS `$GPRMC` 7
+Course: GPS `$GPRMC` 8
+Heading: IMU `-event.orientation.x`
 
 Lateral Velocity
-Velocity: GPS $GPRMC 7
-Course: GPS $GPRMC 8
-Heading: IMU '-event.orientation.x'
+Velocity: GPS `$GPRMC` 7
+Course: GPS `$GPRMC` 8
+Heading: IMU `-event.orientation.x`
 
 ## SORT ##
 Rear Steer Angle
