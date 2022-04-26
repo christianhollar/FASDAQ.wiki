@@ -12,7 +12,8 @@ Course: $GPRMC 8
 
 ### IMU ###
 **Format: 
-<NAME_OF_MEASUREMENT `Code_Snippet`>**
+* <NAME_OF_MEASUREMENT> `<CODE_SNIPPET>`
+  * Topic: <TOPIC_NAME>
 
 * Longitudinal Acceleration `Acc.x()`
   * Topic: /Acc_X  
