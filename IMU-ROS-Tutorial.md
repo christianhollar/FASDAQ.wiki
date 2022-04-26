@@ -1,4 +1,4 @@
-## BNO055 ##
+## BNO055 Absolute Orientation Sensor ##
 
 ![BNO055 Image](https://cdn-learn.adafruit.com/assets/assets/000/024/585/medium800/sensors_2472_top_ORIG.jpg?1429638074)
 
