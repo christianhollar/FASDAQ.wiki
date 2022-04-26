@@ -14,25 +14,25 @@ Longitudinal Acceleration `Acc.x()`
 Lateral Acceleration `Acc.y()`
 - Topic: /Acc_Y
 
-Roll Velocity 'gyro.x()'
+Roll Velocity `gyro.x()`
 - Topic: /Gyro_X
 
-Pitch Velocity 'gyro.y()'
+Pitch Velocity `gyro.y()`
 - Topic: /Gyro_Y
 
-Yaw Velocity 'gyro.z()'
+Yaw Velocity `gyro.z()`
 - Topic: /Gyro_Z
 
-Roll Angle 'euler.x()'
+Roll Angle `euler.x()`
 - Topic: /Euler_X
 
-Pitch Angle 'euler.y()'
+Pitch Angle `euler.y()`
 - Topic: /Euler_Y
 
-Yaw Angle 'euler.z()'
+Yaw Angle `euler.z()`
 - Topic: /Euler_Z
 
-Heading '-event.orientation.x'
+Heading `-event.orientation.x`
 - Topic: /Heading
 
 #### String Pots ####
@@ -41,14 +41,14 @@ Steering-Wheel Angle
 ## Derived Measurements ##
 
 Longitudinal Velocity
-Velocity: GPS `$GPRMC` 7
-Course: GPS `$GPRMC` 8
-Heading: IMU `-event.orientation.x`
+1. Velocity: GPS `$GPRMC` 7
+2. Course: GPS `$GPRMC` 8
+3. Heading: IMU `-event.orientation.x`
 
 Lateral Velocity
-Velocity: GPS `$GPRMC` 7
-Course: GPS `$GPRMC` 8
-Heading: IMU `-event.orientation.x`
+1. Velocity: GPS `$GPRMC` 7
+2. Course: GPS `$GPRMC` 8
+3. Heading: IMU `-event.orientation.x`
 
 ## SORT ##
 Rear Steer Angle
