@@ -2,7 +2,7 @@
 
 ## Arduino Pro Micro ##
 
-!image(https://cdn.bodanius.com/media/1/103103425_Arduino-pro-micro-5V-16MHz_x.png)
+![Arduino Pro Micro Image](https://cdn.bodanius.com/media/1/103103425_Arduino-pro-micro-5V-16MHz_x.png)
 
 ## Wiring ##
 Currently, the team is retrieving data from the BNO055 through an Arduino Pro Micro. Connections are as followed:
