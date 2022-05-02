@@ -18,8 +18,9 @@ The problems with the SCADA subsystem included: slow operating speed, unnecessar
 
 # Project and Team Organization #
 
+5.1:
 The entirety of the first semester included bringing SCADA to an operational state. Pairing our personal research with our firsthand experience with the SCADA subsystem allowed us to identify what was most important in developing a data acquisition subsystem for the FSAE team. 
-
+5.2:
 The FASDAQ subsystem is comprised of three members: Christian Hollar, Matthew Post, and James Kiley. Christian was responsible for writing the software and documentation included in the following processes: 
 
 1. Determining what should be measured by the AOS, GPS, and String Pot sensors.
@@ -36,15 +37,53 @@ James was responsible for the development of a new
 1. 
 2.
 
-Upon assigning goals, the FASDAQ sub-team took into account each of the members previous relevant experiences and what they personally were looking to get out of the year. There were certain goals 
+5.3:
+Upon assigning goals, the FASDAQ sub-team took into account each of the members previous relevant experiences and what they personally were looking to get out of the year. There were certain goals that were simply too much to accomplish for the amount of time available and experience of the team members. The sub-team came to a unanimously agreed upon set of goals that could be accomplished within the semester:
+
+A single PC utilizing ROS was available to the team. Because of Christian's academic and professional software experiences, he was designated as the member in charge of writing the software that would accomplish the processes previously mentioned. 
+
+Because of Matthew's
+
+Because of James'
+
+It was important 
 
 Additionally, the sub-team consistently looked to what the team as a whole needed throughout the year. As anticipated, there were certain times where other teams needed extra hands in order to accomplish more time restricted tasks. 
 
-5.2:
+5.4:
 
-5.3:
+5.5:
 
 
 # Final Budget Update #
 
 # Recommendations for Future Work #
+
+7.2. Instructions and knowledge transfer
+7.2.1. Instructions on programming/hardware specifics
+7.2.2. Useful resources
+7.2.3. Software/hardware to avoid
+
+#### Instructions on programming/hardware specifics ####
+
+Sensor Tutorials:
+[AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/IMU-ROS-Tutorial)
+[GPS ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-ROS-Arduino-Tutorial)
+[LIDAR ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-ROS-Tutorial)
+[String Potentiometer ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-Pot-ROS-Tutorial)
+
+ROS Tutorials:
+[Launch File Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Launch-File-Tutorial)
+[Custom Messages](https://github.com/christianhollar/FASDAQ/wiki/Custom-Messages-ROS)
+[Measurements & Topics]()
+
+Linux Tutorials:
+[Udev Rules Tutorial]()
+[Misc. Linux Commands]()
+
+#### Useful Resources ####
+[First Day on the Job]()
+
+
+
+Software/Hardware to Avoid
