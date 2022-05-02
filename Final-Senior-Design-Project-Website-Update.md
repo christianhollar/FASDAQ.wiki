@@ -2,7 +2,40 @@
 
 Each year, a new group of senior students join the Lafayette College FSAE team and work to improve the current electric vehicle to ensure maximum performance at the Formula Hybrid competition. Upon evaluation of the 2020 - 2021 electric vehicle, the team identified the data acquisition subsystem SCADA did not operate fast enough to be beneficial for anything more than a debugging tool. In response, the team created a new subsystem named FASDAQ representing fast data acquisition. 
 
-The problems with the SCADA subsystem included: slow operating speed, unnecessarily complex structure, inability to access remotely, and lack of documentation. The FASDAQ sub-team set out to create a new subsystem that would efficiently produce team beneficial data that could be accessed remotely during operation. Most importantly, the subsystem would be created in a manner that future teams could easily learn how to utilize and manipulate it.
+The problems with the SCADA subsystem included: slow operating speed, unnecessarily complex structure, inability to access remotely, and lack of documentation. The FASDAQ sub-team set out to create a new subsystem that would efficiently produce team beneficial data that could be accessed remotely during operation. Most importantly, the subsystem would be created in a manner that future teams could easily learn how to manipulate it to match their specific goals.
+
+Functional Requirements:
+
+| Steady-State Cornering Specifications | Successful Bound |
+| ------------------------------------- | ---------------- |
+| Turn Radius Deviation | ± 2% or 2 m |
+| Lateral Acceleration | ± 5% |
+| Longitudinal Velocity | ± 3% |
+
+| Measurements & Maximum "Overall" Error | Successful Bound |
+| -------------------------------------- | ---------------- |
+| Longitudinal Velocity |
+| Lateral Acceleration |
+| Steering-Wheel Angle |
+| Yaw Velocity |
+| Lateral Velocity |
+| Longitudinal Acceleration |
+| Vehicle Roll Angle |
+| Front Steer Angle |
+| Rear Steer Angle |
+
+
+| Fishhook Specifications | 
+| --------------------------------- |
+|
+
+| Acceleration 0 - Top Speed Specifications | 
+| --------------------------------- |
+|
+
+| Stopping Distance at Straight-Line Braking Specifications | 
+| --------------------------------- |
+|
 
 # Solution Space #
 
