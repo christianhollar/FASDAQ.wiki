@@ -67,19 +67,37 @@ Additionally, the sub-team consistently looked to what the team as a whole neede
 #### Instructions on programming/hardware specifics ####
 
 Sensor Tutorials:
-[AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/IMU-ROS-Tutorial)
-[GPS ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-ROS-Arduino-Tutorial)
-[LIDAR ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-ROS-Tutorial)
-[String Potentiometer ROS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-Pot-ROS-Tutorial)
+
+Included Information:
+1. Sensor & Micro-controller Name, Image
+2. Wiring
+3. Sensor Capabilities
+4. Sensor Measurements
+5. Relevant Topics & Perspectives
+
+- [AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/IMU-ROS-Tutorial)  
+- [GPS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-ROS-Arduino-Tutorial)  
+- [LIDAR Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-ROS-Tutorial)
+- [String Potentiometer Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-- Pot-ROS-Tutorial)
 
 ROS Tutorials:
-[Launch File Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Launch-File-Tutorial)
-[Custom Messages](https://github.com/christianhollar/FASDAQ/wiki/Custom-Messages-ROS)
-[Measurements & Topics]()
+
+Included Information:
+1. Purpose of ROS Specific Structures
+2. Implementation Guides
+3.
+4.
+ 
+- [Launch File Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Launch-File-Tutorial)
+- [Custom Messages](https://github.com/christianhollar/FASDAQ/wiki/Custom-Messages-ROS)
+- [Measurements & Topics]()
 
 Linux Tutorials:
-[Udev Rules Tutorial]()
-[Misc. Linux Commands]()
+
+Included Information: 
+
+- [Udev Rules Tutorial]()
+- [Misc. Linux Commands]()
 
 #### Useful Resources ####
 [First Day on the Job]()
