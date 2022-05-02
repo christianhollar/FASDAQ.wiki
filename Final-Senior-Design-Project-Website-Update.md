@@ -78,7 +78,12 @@ Included Information:
 - [AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/IMU-ROS-Tutorial)  
 - [GPS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-ROS-Arduino-Tutorial)  
 - [LIDAR Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-ROS-Tutorial)
-- [String Potentiometer Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-- Pot-ROS-Tutorial)
+- [String Potentiometer Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-Pot-ROS-Tutorial)
+
+Measurements & Derivation Key:
+
+- 
+
 
 ROS Tutorials:
 
@@ -90,7 +95,7 @@ Included Information:
  
 - [Launch File Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Launch-File-Tutorial)
 - [Custom Messages](https://github.com/christianhollar/FASDAQ/wiki/Custom-Messages-ROS)
-- [Measurements & Topics]()
+- [Topics]()
 
 Linux Tutorials:
 
@@ -100,8 +105,8 @@ Included Information:
 - [Misc. Linux Commands]()
 
 #### Useful Resources ####
-[First Day on the Job]()
-
-
+- [First Day on the Job]()
+- [Git Tutorial]()
+- [Testing Deliverable]()
 
 Software/Hardware to Avoid
