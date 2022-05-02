@@ -7,13 +7,13 @@ The problems with the SCADA subsystem included: slow operating speed, unnecessar
 Functional Requirements:
 
 | Steady-State Cornering Specifications | Successful Bound |
-| ------------------------------------- | ---------------- |
+| :-----------------------------------: | :--------------: |
 | Turn Radius Deviation | ± 2% or 2 m |
 | Lateral Acceleration | ± 5% |
 | Longitudinal Velocity | ± 3% |
 
 | Measurements & Maximum "Overall" Error | Successful Bound |
-| -------------------------------------- | ---------------- |
+| :------------------------------------: | :--------------: |
 | Longitudinal Velocity |
 | Lateral Acceleration |
 | Steering-Wheel Angle |
