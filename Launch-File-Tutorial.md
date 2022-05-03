@@ -1,5 +1,10 @@
-## How to write a launch file? ##
-Launch files allow you to simultaneously "launch" multiple nodes at one time and roscore with a single terminal command. For example, rather than individual launching the IMU, GPS, and String Pot nodes individually, we can use a launch file to run all of them at once.
+# Launch Files
+
+## Why write a launch file?
+
+Launch files allow you to simultaneously "launch" multiple nodes at one time with a single terminal command. For example, rather than running the sensor nodes individually, we can use a launch file to run them all at once.
+
+## How to write a launch file? 
 
 Launch files are XML files. Everything you write should go between the <launch> and </launch> tags. 
 
@@ -10,7 +15,7 @@ Node:
 <node pkg = "fasdaq" type = "NAME_OF_NODE" name = "REFERENCE_NAME" />
 ```
 
-node pkg, type, and name are different types of arguments. You only need to change the value, what goes within the quotations, for each new node launch line. 
+node pkg, type, and name are different types of arguments. You only need to change the value, what goes within the quotations, for each new node you include within your launch file.
 
 Currently, the GPS sensor node is located at:
 ```console
@@ -22,7 +27,7 @@ So you would write:
 <node pkg = "fasdaq" type = "node_GPS.py" name = "GPS">
 ```
 
-It's important to note that the ```name = "GPS"``` is of the user's choice. 
+It's important to note that the ```name = "GPS``` is of the user's choice. 
 
 Launch:
 ```
@@ -48,8 +53,6 @@ The fasdaq subsystem also uses a LIDAR package built into ROS. The package name 
 ```
 <include file = "$(find rplidar_ros)/launch/view_rplidar.launch" /> 
 ```
-
-You can do much more with this. For right now, however, this is covers what is utilized by FASDAQ.
 
 Additional Documentation:  
 roslaunch: https://wiki.ros.org/roslaunch   
