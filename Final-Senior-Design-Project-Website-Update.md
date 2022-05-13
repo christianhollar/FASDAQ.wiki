@@ -117,6 +117,32 @@ Testing Specifications:
 
 - No Major Steering Corrections
 
+Strengths of Subsystem:
+- Improved Sampling Rate & Complexity(SCADA)
+- Straightforward Sensor Integration
+- Live Plotting
+- Remote Accessibility
+
+Strengths of Test Plan:
+- Proof of Operational Data Acquisition System
+- Demonstration of 
+- Automatic Data Post Processing Included
+
+Weaknesses:
+- Passenger Vehicle
+- Missing Steady State Cornering/Fishhook Test
+- AOS Accuracy
+- Missing String Potentiometers
+- Missing Data Streams (Non-Scoped Sensors)
+  - Steering-Wheel Angle
+  - Steering-Wheel Torque
+  - Brake Line Pressure
+  - Brake Disc Temperature
+  - Suspension Movement
+- Incomplete PCB 
+- Completed With ThinkPad Laptop
+  - Meerkat is not operational until Wifi is setup. Monitor is not accessible on vehicle. Remote laptop will need to launch designated launch file which requires simultaneous/mutual Wifi connection. 
+
 # Prototyping and Testing #
 
 During the testing period, the FASDAQ subsystem did not have access to the Formula Hybrid vehicle as it was at competition. Because of this, testing was completed with a passenger vehicle. The team decided the only tests that could be performed safely in a passenger vehicle were: Acceleration 0 - Top Speed, Stopping Distance at Straight-Line Braking Test, & Single Lane Change. These tests were performed on various highways surrounding Easton, Pennsylvania. The Acceleration 0 - Top Speed took place on a reasonably straight and level on-ramp. The Stopping Distance at Straight-Line Braking Test took place on a reasonably straight and level off-ramp. The single lane change took place on a straight and level section of the highway. 
