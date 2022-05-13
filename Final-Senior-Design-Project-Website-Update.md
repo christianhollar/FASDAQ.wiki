@@ -59,6 +59,18 @@ Double Lane Change Test:
 
 No sub-system integration took place for these tests. However, the CARSIM subsystem has generated theoretical data for the previously mentioned tests.
 
+The GPS sensor acquired data at approximately 1 Hz. The Absolute Orientation Sensor acquired data at 106 Hz. ISO Standards set a minimum sampling frequency of 8 Hz.
+
+ The GPS used has the ability to operate between 1-18 Hz when acquiring a single NMEA sentence. The only NMEA sentence required for these tests was $GNRMC. The GPS arduino node is currently programmed to collect all NMEA sentences. In this state, the manufacturer lists the sampling frequency between 1 Hz - 10 Hz with a default of 1 Hz. The arduino code did not specify an update rate. 
+
+As a result, the GPS arduino node needs to specify a greater update rate. If NMEA sentences outside of $GNRMC are found to be valuable for future testing, the GPS needs to be set to Concurrent GNSS (Multiple NMEA Sentences). Otherwise, the GPS should be set to collect a single GNSS ($GNRMC). The sampling frequency should be set to a value above 8 Hz. 
+
+With the AOS sensor operating above the constrained value of 8 Hz, no further improvements are necessary. The AOS ROS node, on the other hand, can be improved. The calculated longitudinal and lateral velocities are not accurate to the vehicle. This can be greatly improved by implementing the [Kalman Filter](https://ieeexplore.ieee.org/document/5529507). 
+
+The literature review allowed us to predict the experimental data would not be beneficial to the team. However, the previous data acquisition design SCADA operated with a sampling frequency well over 1 Hz
+
+The two tests with specifications, Straight-Line Braking and Straight-Line Acceleration, were failures. The single lane change was technically a success as the relevant ISO standard only requires specific measurements and a specific movement of the vehicle. The single lane change movement was completed and all of the required measurements were acquired. 
+
 
 
 # Broader Impacts #
