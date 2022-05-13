@@ -6,7 +6,7 @@ The problems with the SCADA subsystem included: slow operating speed, unnecessar
 
 Functional Requirements:
 
-Metric Measurements (GPS & AOS):
+Metric Measurements (GPS & AOS):  
 _ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 _Target metrics vary by test. Testing protocol given in next section._
 - Longitudinal & Lateral Velocity
@@ -15,7 +15,7 @@ _Target metrics vary by test. Testing protocol given in next section._
 - Yaw & Pitch Angle
 - Roll, Pitch, & Yaw Velocity
 
-Subsystem Metrics & Objectives:
+Subsystem Metrics & Objectives:  
 - Sampling Rate: 8 Hz
   - _ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Simultaneous Data Intake
