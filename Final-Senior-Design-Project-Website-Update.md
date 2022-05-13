@@ -161,9 +161,13 @@ The FASDAQ subsystem is comprised of three members: Christian Hollar, Matthew Po
 3. Live plotting the acquired data against time using Python and ROS (Robot Operating System).
 4. Displaying which sensors were active on an LED screen. 
 
-Matthew was responsible for the physical integration of the subsystem within the car:
+Individual Impact
+Matthew was responsible for the development of the physical enclosure for FASDAQ as well as the development of the initial integrated printed circuit board. Matthew accomplished the following:
+1. Modeled in Inventor multiple iterations of the physical enclosure of FASDAQ
+2. Produced necessary drawings for the custom manufactured standoffs that serve to separate the layers of FASDAQ
+3. Designed and purchased the first version of an integrated PCB that is currently configured to include the following sensors: AOS, GPS, four suspension string potentiometers, and a steering angle string potentiometer. The PCB also currently has the ability to be connected to a programmable liquid crystal display that can respond to user input to determine if the GPS and AOS have achieved their necessary data locks.
+4. Assembled the initial enclosure and routed necessary wiring to allow for initial testing and demos during the spring poster demonstration session.
 
-1.
 
 James was responsible for the development of a new 
 
@@ -175,7 +179,7 @@ Upon assigning goals, the FASDAQ sub-team took into account each of the members 
 
 A single PC utilizing ROS was available to the team. Because of Christian's academic and professional software experiences, he was designated as the member in charge of writing the software that would accomplish the processes previously mentioned. 
 
-Because of Matthew's
+Because of Matthew’s work, the team was able to demonstrate the full FASDAQ system off of the meerkat mini pc out of its enclosure, as well as developing relatively straightforward next steps to facilitate the testing of FASDAQ on the formula vehicle. 
 
 Because of James'
 
@@ -188,6 +192,36 @@ Additionally, the sub-team consistently looked to what the team as a whole neede
 5.5:
 
 # Recommendations for Future Work #
+### Physical Enclosure Recommendations:
+After completing the first iteration of the physical enclosure of FASDAQ there have been a handful of issues with the design that have been identified and are recommended be fixed in future iterations.
+
+- Identified Issue:  Acrylic plates that support each level of the enclosure are not stiff enough to support the weight of the power source or the meerkat mini pc without significant deflection occurring while stationary. 
+- Recommendation: 
+Change the type of acrylic to a stiffer model or to redesign the plates such that levels supporting heavy components (battery and meerkat) are made out of aluminum or another material with higher stiffness. 
+- Identified Issue: The current design of the enclosure did not account for the length or bulk of the necessary cables to power the meerkat from the battery. 
+- Recommendation:
+As such, it is recommended that enclosure dimensions are increased to be able to manage the current cables more aptly or decrease the overall length of the power transfer cables. 
+- Identified Issue: Current mounting for meerkat is industrial strength velcro
+- Recommendation:
+It is recommended that future iterations of FASDAQ redesign the mounting of the meerkat in order to better protect against possible movement of the mini pc during testing. While industrial strength velcro is acceptable for stationary demos, while in motion the meerkat should be better secured as to ensure no unplanned release of the meerkat during movement.
+- Identified Issue: Battery is currently held in place via contact resistance with 3D printed parts
+- Recommendation:
+It is recommended that an alternative mounting solution for the power source for FASDAQ is identified/designed to prevent potential movement of the battery (similar issue identified with meerkat mounting.
+- Identified Issue: No identified mounting points on the formula hybrid vehicle
+- Recommendation:
+It is recommended that mounting points for the current vehicle are identified and that conversations occur with the technical director of future vehicles in order to include mounting points in the initial design of following vehicles. 
+
+### PCB Recommendations:
+After completing the first iteration of the PCB the following issues were identified in which the current design fails to achieve all desired objectives.
+- Identified Issue: Current PCB is only configured to allow for sensors to be connected to cables.
+- Recommendation:
+It is recommended that future designs of the PCB redo the connecting pinout locations for the AOS and GPS such that those sensors can sit on the board without any connecting cables. 
+- Identified Issue: Current pin layouts are unlabeled on the board.
+- Recommendation:
+It is recommended that future designs of the PCB annotate the top layer of the board such that pins for connecting sensors are labeled in order to more easily connect necessary sensors and troubleshoot assembly issues. 
+- Identified Issue: Lack of potentiometer for amplifying the magnitude of string potentiometers.
+- Recommendation:
+It is recommended that future designs of the PCB include a potentiometer and an op amp in order to increase the magnitude of the output signals of the string potentiometers in order to properly show the dynamics of the angular displacement of the potentiometer. This recommendation is necessary because the string potentiometers are at a significant resistance and in turn will have limited signal magnitude for smaller changes in potentiometer position.
 
 7.2. Instructions and knowledge transfer
 7.2.1. Instructions on programming/hardware specifics
@@ -240,3 +274,4 @@ Included Information:
 - [Testing Deliverable]()
 
 Software/Hardware to Avoid
+
