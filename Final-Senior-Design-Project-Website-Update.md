@@ -62,9 +62,15 @@ Testing Specifications:
 | t<sub>ss</sub> to t<sub>2</sub> | ±1 km/h Mean Value|
 - No Major Steering Corrections
 
+- Double Lane Change Test Design:
+  - The Endurance event requires similar movements to the Double Lane Change Test. The 2013 proposed endurance course is available to students. The FASDAQ subteam felt the double lane change is a similar maneuver to previous course propositions with one shown under the fishook design. The test has been designed in accordance with ISO 3888-
+
 | Double Lane Change | Successful Bound |
 | :----------------: | :--------------: |
 | Track Length | 125 m |
+
+- Fishhook Test Design:
+  - The Fishhook Test acts as a vehicle handling evaluation which is directly assessed by the Endurance event. There are numerous industry tests utilized when evaluating vehicle handling, and the team feels the Fishhook maneuver requires more handling than the events. Theoretically, the vehicle should be prepared for any handling test if it can perform the fishhook. 
 
 | Fishhook Nominal Load (Yes/No) Specifications | 
 | :-------------------------------------------: |
@@ -72,12 +78,17 @@ Testing Specifications:
 | Two Wheel Lift|
 | Rim to Pavement Contact |
 | Tire Debeading |
+- Steady-State Cornering Test Design:
+  - The Autocross event specifically evaluates vehicle cornering performance. The industry standard test for cornering, according to ISO 4138, is the Steady-State Cornering test in which the vehicle moves in a circle at a constant speed. This test will be critical in improving the cornering ability of future Formula Hybrid vehicles. However, this specific test demonstrates the ability for FASDAQ to acquire valuable data to help improve the cornering performance of the vehicle under inspection. 
 
 | Steady-State Cornering Specifications | Successful Bound |
 | :-----------------------------------: | :--------------: |
 | Turn Radius Deviation | ± 2% nominal Value |
 | Lateral Acceleration | ± 5% Mean Value |
 | Longitudinal Velocity | ± 3% Mean Value |
+
+- Stopping Distance at Straight-Line Braking with ABS Test Design:
+  - The autocross event references braking as a factor under evaluation. The industry standard braking evaluation examination, according to ISO 21994, is this specific test.
 
 | Stopping Distance at Straight-Line Braking Specifications | 
 | --------------------------------- |
