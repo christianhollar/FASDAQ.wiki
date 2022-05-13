@@ -4,19 +4,9 @@ Each year, a new group of senior students join the Lafayette College FSAE team a
 
 The problems with the SCADA subsystem included: slow operating speed, unnecessarily complex structure, inability to access remotely, and lack of documentation. The FASDAQ sub-team set out to create a new subsystem that would efficiently produce team beneficial data that could be accessed remotely during operation. Most importantly, the subsystem would be created in a manner that future teams could easily learn how to manipulate it to match their specific goals.
 
+The following 
 Functional Requirements:
-
-Constraints:
-- Passenger Vehicle
-- Available Sensors: GPS & AOS
-- ROS (Robotics Operating System) & Linux
-- Languages: Arduino, C, Python
-- CPU: Meerkat System - 76
-- Current Testing Environment: Public Roads
-
-
-
-# Solution Space #
+- Sampling Frequency: 8 Hz
 
 Measurement Specifications (GPS & AOS)
 - Longitudinal & Lateral Velocity
@@ -35,6 +25,29 @@ Future Tire Required Metrics:
 - Run at least 150 km on test vehicle.
 - Tread depth of at least 90% original value.
 - Pressure specified by manufacturer.
+
+Constraints:
+- Passenger Vehicle
+- GPS: BN-220 Dual GPS Glonass Module Navigation TTL Level 9600bps and GPS Passive Antenna for Arduino Raspberry Pi Pixhawk F3 CC3D Betaflight F4 Flight Control Geekstory
+- AOS: Adafruit Absolute Orientation Sensor
+- Microcontroller: Teyleten Robot Pro Micro Atmega32U4 5V 16MHz Module Board Micro USB Pro Micro Development Board Microcontroller
+- ROS (Robotics Operating System) & Linux
+- Languages: Arduino, C, Python
+- CPU: Meerkat System - 76
+- Current Testing Environment: Public Roads
+
+
+
+# Solution Space #
+
+The evaluations have been designed in response to the three different dynamic events the vehicle will undergo included within The Formula Hybrid Competition. They are the Acceleration Event, Autocross Event, and Endurance Event. The Acceleration Event evaluates vehicle performance on their accelerating abilities from a standing start in a straight line. The Autocross Event evaluates vehicle performance on their maneuverability and handling qualities by testing the acceleration, braking, and cornering features into a single event. The Endurance Event assesses vehicle acceleration, speed, handling, and dynamics over a distance of approximately 44 kilometers. 
+
+The experiment will include five separate industry standard passenger vehicle dynamics tests including Steady-State Cornering, Fishhook, Double Lane Change, Acceleration From Zero to Set Speed, and Stopping Distance at Straight-Line Braking with ABS. The dynamic tests have been developed in accordance with the International Organization for Standardization (ISO) Passenger Vehicle Standards, specifically 4138, 3888-1, & 21994, and the National Highway Traffic Safety Administration (NHTSA) Standard “Laboratory Test Procedure for Dynamic Rollover: The Fishhook Maneuver Test Procedure.” They are linked under the references section. Each of these experiments evaluate vehicle dynamics directly related to the dynamic events previously mentioned. Their individual values are further discussed in the experimental design section. 
+
+The data collected will be compared to theoretical data generated from CarSim, a vehicle performance simulator software program. MATLAB also provides simulations specific to the chosen tests. 
+
+- Acceleration 0-Top Speed Test Design:
+  - The Acceleration event is essentially the same as the Acceleration 0 - Top Speed Test. As a result, future Formula Hybrid vehicles will want to conduct this test to evaluate performance. 
  
 | Acceleration 0 - Top Speed Specifications | Successful Bound |
 | ----------------------------------------: | :--------------: |
