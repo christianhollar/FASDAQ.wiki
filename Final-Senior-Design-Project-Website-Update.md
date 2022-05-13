@@ -37,7 +37,7 @@ Future Tire Required Metrics:
 | Longitudinal Velocity | ± 1 km/h |
 | Mean Lateral Acceleration | ± 3 m/s^2 |
 | Yaw Velocity | ± 5 \Degree /s |
-| t<sub>1<//sub> to t<sub>ss<//sub> | ±1 km/h |
+| t_1 to t_ss | ±1 km/h |
 | t<sub>ss<//sub> to t<sub>2<//sub> | ±1 km/h |
 
 | Double Lane Change | 
