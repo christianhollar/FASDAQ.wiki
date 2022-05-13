@@ -32,8 +32,8 @@ Future Tire Required Metrics:
 - Tread depth of at least 90% original value.
 - Pressure specified by manufacturer.
  
-| Acceleration 0 - Top Speed Specifications | 
-| --------------------------------- |
+| Acceleration 0 - Top Speed Specifications | Successful Bound |
+| ----------------------------------------- | :--------------: |
 | Longitudinal Velocity | ± 1 km/h |
 | Mean Lateral Acceleration | ± 3 m/s^2 |
 | Yaw Velocity | ± 5 \Degree /s |
