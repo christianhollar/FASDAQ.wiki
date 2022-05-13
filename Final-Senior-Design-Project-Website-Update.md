@@ -4,10 +4,12 @@ Each year, a new group of senior students join the Lafayette College FSAE team a
 
 The problems with the SCADA subsystem included: slow operating speed, unnecessarily complex structure, inability to access remotely, and lack of documentation. The FASDAQ sub-team set out to create a new subsystem that would efficiently produce team beneficial data that could be accessed remotely during operation. Most importantly, the subsystem would be created in a manner that future teams could easily learn how to manipulate it to match their specific goals.
 
+A testing plan for the vehicle is also included within this subsystem which introduced new metrics, objectives, and constraints. 
+
 Functional Requirements:
 
 Metric Measurements (GPS & AOS):  
-_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+_ISO 15037-1 Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 _Target metrics vary by test. Testing protocol given in next section._
 - Longitudinal & Lateral Velocity
 - Longitudinal & Lateral Acceleration
@@ -17,7 +19,7 @@ _Target metrics vary by test. Testing protocol given in next section._
 
 Subsystem Metrics & Objectives:  
 - Sampling Rate: 8 Hz
-  - _ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+  - _ISO 15037-1 Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Simultaneous Data Intake
   - AOS (4 x 3 Axis Vector), GPS (6 $GNSS NMEA Sentence), LIDAR, 4 x String Pots (Single Stream)
   - Total Streams 23 Streams Across 7 ROS Nodes
@@ -27,15 +29,15 @@ Subsystem Metrics & Objectives:
 - AOS Sampling Rate: 100 Hz
   - Maximum Rate: [AOS Datasheet](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/downloads)
 
-Future Test Track Required Metrics & Objectives:
-_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+Future Test Track Required Metrics & Objectives:  
+_ISO 15037-1 Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Smooth, Clean, Dry, and Uniform Paved Road Surface (Yes/No)
 - Gradient Shall Not Exceed 2% 
 - Recommended Gradient (1.5%)
 - Wind Velocity Shall Not Exceed 5 m/s
 
-Future Tire Required Metrics & Objectives:
-_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+Future Tire Required Metrics & Objectives:  
+_ISO 15037-1 Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Run at least 150 km on test vehicle.
 - Tread depth of at least 90% original value.
 - Pressure specified by manufacturer.
@@ -48,9 +50,12 @@ Constraints:
 - ROS (Robotics Operating System) & Linux
 - Languages: Arduino, C, Python
 - CPU: Meerkat System - 76
+- Store Sensor Data
 - Current Testing Environment: Public Roads
 
+Initially, FASDAQ began with the AOS sensor and a list of recommended measurements from [Analysis Techniques for Racecar Data Acquisition](https://www.amazon.com/Analysis-Techniques-Racecar-Data-Acquisition/dp/076801655X). A GPS sensor was purchased to help with this list of measurements. String Potentiometers began development in order to acquire some of the remaining measurements. Another subsystem needed the LIDAR sensor in order to validate their individual prototype subsystem design. The budget limited additional sensors. However, the majority of the recommended measurements from our literature review were covered. The remaining measurements required relatively expensive sensors that typically only introduced a single new data stream of value.
 
+ISO 15037-1 supported the listed measurements and introduced the metrics: minimum sampling frequency of the system, sampling frequency of each data stream
 
 # Solution Space 
 
