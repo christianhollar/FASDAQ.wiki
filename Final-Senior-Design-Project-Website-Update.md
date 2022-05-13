@@ -1,4 +1,4 @@
-# Problem Space #
+# Problem Space 
 
 Each year, a new group of senior students join the Lafayette College FSAE team and work to improve the current electric vehicle to ensure maximum performance at the Formula Hybrid competition. Upon evaluation of the 2020 - 2021 electric vehicle, the team identified the data acquisition subsystem SCADA did not operate fast enough to be beneficial for anything more than a debugging tool. In response, the team created a new subsystem named FASDAQ representing fast data acquisition. 
 
@@ -55,11 +55,11 @@ Constraints:
 
 Initially, FASDAQ began with the AOS sensor and a list of recommended measurements from [Analysis Techniques for Racecar Data Acquisition](https://www.amazon.com/Analysis-Techniques-Racecar-Data-Acquisition/dp/076801655X). A GPS sensor was purchased to help with this list of measurements. String Potentiometers began development in order to acquire some of the remaining measurements. Another subsystem needed the LIDAR sensor in order to validate their individual prototype subsystem design. The budget limited additional sensors. However, the majority of the recommended measurements from our literature review were covered. The remaining measurements required relatively expensive sensors that typically only introduced a single new data stream of value.
 
-ISO 15037-1 supported the listed measurements and introduced the metrics: minimum sampling frequency of the system, sampling frequency of each data stream
+ISO 15037-1 supported the listed measurements and introduced the metrics: minimum sampling frequency of the system, sampling frequency of each data stream, required data streams, tire metrics and objectives, and track metrics and objectives. 
 
 # Solution Space 
 
-The evaluations have been designed in response to the three different dynamic events the vehicle will undergo included within The Formula Hybrid Competition. They are the Acceleration Event, Autocross Event, and Endurance Event. The Acceleration Event evaluates vehicle performance on their accelerating abilities from a standing start in a straight line. The Autocross Event evaluates vehicle performance on their maneuverability and handling qualities by testing the acceleration, braking, and cornering features into a single event. The Endurance Event assesses vehicle acceleration, speed, handling, and dynamics over a distance of approximately 44 kilometers. 
+The testing solutions have been designed in response to the three different dynamic events the vehicle will undergo included within The Formula Hybrid Competition. They are the Acceleration Event, Autocross Event, and Endurance Event. The Acceleration Event evaluates vehicle performance on their accelerating abilities from a standing start in a straight line. The Autocross Event evaluates vehicle performance on their maneuverability and handling qualities by testing the acceleration, braking, and cornering features into a single event. The Endurance Event assesses vehicle acceleration, speed, handling, and dynamics over a distance of approximately 44 kilometers. 
 
 The initial testing solution included five separate industry standard passenger vehicle dynamics tests including Steady-State Cornering, Fishhook, Double Lane Change, Acceleration From Zero to Set Speed, and Stopping Distance at Straight-Line Braking. The dynamic tests have been developed in accordance with the International Organization for Standardization (ISO) Passenger Vehicle Standards, specifically 4138, 3888-1, & 21994, and the National Highway Traffic Safety Administration (NHTSA) Standard “Laboratory Test Procedure for Dynamic Rollover: The Fishhook Maneuver Test Procedure.” They are linked under the references section. Each of these experiments evaluate vehicle dynamics directly related to the dynamic events previously mentioned. 
 
@@ -97,6 +97,7 @@ Testing Specifications:
 | Two Wheel Lift|
 | Rim to Pavement Contact |
 | Tire Debeading |
+
 - Steady-State Cornering Test Design:
   - The Autocross event specifically evaluates vehicle cornering performance. The industry standard test for cornering, according to ISO 4138, is the Steady-State Cornering test in which the vehicle moves in a circle at a constant speed. This test will be critical in improving the cornering ability of future Formula Hybrid vehicles. However, this specific test demonstrates the ability for FASDAQ to acquire valuable data to help improve the cornering performance of the vehicle under inspection. 
 
