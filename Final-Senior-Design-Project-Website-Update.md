@@ -4,24 +4,38 @@ Each year, a new group of senior students join the Lafayette College FSAE team a
 
 The problems with the SCADA subsystem included: slow operating speed, unnecessarily complex structure, inability to access remotely, and lack of documentation. The FASDAQ sub-team set out to create a new subsystem that would efficiently produce team beneficial data that could be accessed remotely during operation. Most importantly, the subsystem would be created in a manner that future teams could easily learn how to manipulate it to match their specific goals.
 
-The following 
 Functional Requirements:
-- Sampling Frequency: 8 Hz
 
-Measurement Specifications (GPS & AOS)
+Metric Measurements (GPS & AOS):
+_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+_Target metrics vary by test. Testing protocol given in next section._
 - Longitudinal & Lateral Velocity
 - Longitudinal & Lateral Acceleration
 - Sideslip Angle
 - Yaw & Pitch Angle
 - Roll, Pitch, & Yaw Velocity
 
-Future Test Track Required Metrics:
+Subsystem Metrics & Objectives:
+- Sampling Rate: 8 Hz
+  - _ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
+- Simultaneous Data Intake
+  - AOS (4 x 3 Axis Vector), GPS (6 $GNSS NMEA Sentence), LIDAR, 4 x String Pots (Single Stream)
+  - Total Streams 23 Streams Across 7 ROS Nodes
+- GPS Sampling Rate: 10 - 18 Hz
+  - Single Sentence Max Rate: [BN-220](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
+  - Concurrent Sentence Max Rate: [BN-220](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
+- AOS Sampling Rate: 100 Hz
+  - Maximum Rate: [AOS Datasheet](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/downloads)
+
+Future Test Track Required Metrics & Objectives:
+_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Smooth, Clean, Dry, and Uniform Paved Road Surface (Yes/No)
 - Gradient Shall Not Exceed 2% 
 - Recommended Gradient (1.5%)
 - Wind Velocity Shall Not Exceed 5 m/s
 
-Future Tire Required Metrics:
+Future Tire Required Metrics & Objectives:
+_ISO 15037- Road Vehicles - Vehicle Dynamics Test Methods - Part 1: General Conditions for Passenger Cars_
 - Run at least 150 km on test vehicle.
 - Tread depth of at least 90% original value.
 - Pressure specified by manufacturer.
@@ -38,7 +52,7 @@ Constraints:
 
 
 
-# Solution Space #
+# Solution Space 
 
 The evaluations have been designed in response to the three different dynamic events the vehicle will undergo included within The Formula Hybrid Competition. They are the Acceleration Event, Autocross Event, and Endurance Event. The Acceleration Event evaluates vehicle performance on their accelerating abilities from a standing start in a straight line. The Autocross Event evaluates vehicle performance on their maneuverability and handling qualities by testing the acceleration, braking, and cornering features into a single event. The Endurance Event assesses vehicle acceleration, speed, handling, and dynamics over a distance of approximately 44 kilometers. 
 
