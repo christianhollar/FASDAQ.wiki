@@ -115,11 +115,6 @@ Additionally, the sub-team consistently looked to what the team as a whole neede
 
 5.5:
 
-
-# Final Budget Update #
-
-Here Matt
-
 # Recommendations for Future Work #
 
 7.2. Instructions and knowledge transfer
