@@ -22,8 +22,8 @@ Subsystem Metrics & Objectives:
   - AOS (4 x 3 Axis Vector), GPS (6 $GNSS NMEA Sentence), LIDAR, 4 x String Pots (Single Stream)
   - Total Streams 23 Streams Across 7 ROS Nodes
 - GPS Sampling Rate: 10 - 18 Hz
-  - Single Sentence Max Rate: [BN-220](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
-  - Concurrent Sentence Max Rate: [BN-220](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
+  - Single Sentence Max Rate: [BN-220 Datasheet](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
+  - Concurrent Sentence Max Rate: [BN-220 Datasheet](https://files.banggood.com/2016/11/BN-220%20GPS+Antenna%20datasheet.pdf)
 - AOS Sampling Rate: 100 Hz
   - Maximum Rate: [AOS Datasheet](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/downloads)
 
