@@ -156,6 +156,8 @@ Weaknesses of Test Plan:
 
 During the testing period, the FASDAQ subsystem did not have access to the Formula Hybrid vehicle as it was at competition. Because of this, testing was completed with a passenger vehicle. The team decided the only tests that could be performed safely in a passenger vehicle were: Acceleration 0 - Top Speed, Stopping Distance at Straight-Line Braking Test, & Single Lane Change. These tests were performed on various highways surrounding Easton, Pennsylvania. The Acceleration 0 - Top Speed took place on a reasonably straight and level on-ramp. The Stopping Distance at Straight-Line Braking Test took place on a reasonably straight and level off-ramp. The single lane change took place on a straight and level section of the highway. 
 
+The AOS was taped at the center of gravity of the vehicle. The GPS was taped on the dashboard where it could interact and retrieve data through satellite connection. 
+
 The following plots show the collected data from our prototype tests:
 
 Brake Test:
@@ -165,23 +167,23 @@ Acceleration Test:
 ![StartPoster](https://user-images.githubusercontent.com/79064222/168227226-a555bc6c-c1d7-488d-9e3f-d8519cc48b90.jpg)
 
 Double Lane Change Test:
-
+![rightlanechange](https://user-images.githubusercontent.com/79064222/168364383-ea0b62ed-8a39-4508-9e26-d504659ccd1d.jpg)
 
 No sub-system integration took place for these tests. However, the CARSIM subsystem has generated theoretical data for the previously mentioned tests.
 
 The GPS sensor acquired data at approximately 1 Hz. The Absolute Orientation Sensor acquired data at 106 Hz. ISO Standards set a minimum sampling frequency of 8 Hz.
 
- The GPS used has the ability to operate between 1-18 Hz when acquiring a single NMEA sentence. The only NMEA sentence required for these tests was $GNRMC. The GPS arduino node is currently programmed to collect all NMEA sentences. In this state, the manufacturer lists the sampling frequency between 1 Hz - 10 Hz with a default of 1 Hz. The arduino code did not specify an update rate. 
+The GPS used has the ability to operate between 1-18 Hz when acquiring a single NMEA sentence. The only NMEA sentence required for these tests was $GNRMC. The GPS arduino node is currently programmed to collect all NMEA sentences. In this state, the manufacturer lists the sampling frequency between 1 Hz - 10 Hz with a default of 1 Hz. The arduino code did not specify an update rate. 
 
 As a result, the GPS arduino node needs to specify a greater update rate. If NMEA sentences outside of $GNRMC are found to be valuable for future testing, the GPS needs to be set to Concurrent GNSS (Multiple NMEA Sentences). Otherwise, the GPS should be set to collect a single GNSS ($GNRMC). The sampling frequency should be set to a value above 8 Hz. 
 
 With the AOS sensor operating above the constrained value of 8 Hz, no further improvements are necessary. The AOS ROS node, on the other hand, can be improved. The calculated longitudinal and lateral velocities are not accurate to the vehicle. This can be greatly improved by implementing the [Kalman Filter](https://ieeexplore.ieee.org/document/5529507). 
 
-The literature review allowed us to predict the experimental data would not be beneficial to the team. However, the previous data acquisition design SCADA operated with a sampling frequency well over 1 Hz
+The literature review allowed us to predict the experimental data would not be beneficial to the team. However, the previous data acquisition design SCADA operated with a sampling frequency well under 0.005 Hz.
 
-The two tests with specifications, Straight-Line Braking and Straight-Line Acceleration, were failures. The single lane change was technically a success as the relevant ISO standard only requires specific measurements and a specific movement of the vehicle. The single lane change movement was completed and all of the required measurements were acquired. 
+The two tests with specifications, Straight-Line Braking and Straight-Line Acceleration, were failures. During both tests, the car failed to stay within the nominal value bounds for longitudinal acceleration and lateral velocity. The single lane change was technically a success as the relevant ISO standard only requires specific measurements and a specific movement of the vehicle. 
 
-
+Additionally, the track and weather required metrics were not enforced. This would also have deemed all three tests failures.
 
 # Broader Impacts #
 When considering the eight major broader impacts as outlined throughout the year in ME 497 & ME 498 we have concluded that FASDAQ has the following relevant impact in the types of impact listed below.
@@ -202,18 +204,19 @@ In the context of environmental impacts, FASDAQ has the capability to add additi
 ### Economic:
 In the context of economic impacts, FASDAQ facilitates the ability to perform more streamlined testing procedures saving the organization money and time. In developing testing procedures that follow ISO standards, FASDAQ has streamlined such that the organization will have to spend less time in testing trying to identify what to properly test. This will result in saving money by not having to perform testing on multiple days if conditions allow in turn saving additional cost by not having to rent multiple trucks to transport the vehicle. Additionally, in constructing a data acquisition system as a validation tool the organization will save additional costs associated with identifying major issues prior close to competition date that require pricey redesigns and rush orders of parts from vendors. 
 	
-
 # Project and Team Organization #
 
-5.1:
-The entirety of the first semester included bringing SCADA to an operational state. Pairing our personal research with our firsthand experience with the SCADA subsystem allowed us to identify what was most important in developing a data acquisition subsystem for the FSAE team. 
-5.2:
+The entirety of the first semester included bringing SCADA to an operational state. Pairing our personal research with our firsthand experience with the SCADA subsystem allowed us to identify what was most important in developing a data acquisition subsystem for the FSAE team. Obviously, this lead us to concluding the data acquisition subsystem should be remade. This allowed us to include all of the ideas that were identified after using SCADA. However, building a system from scratch is a bigger time commitment with more effort going to the subsystem as a whole rather than expanding individual sections.
+
+
 The FASDAQ subsystem is comprised of three members: Christian Hollar, Matthew Post, and James Kiley. Christian was responsible for writing the software and documentation included in the following processes: 
 
 1. Determining what should be measured by the AOS, GPS, and String Pot sensors.
 2. Acquiring the previously mentioned measurements using Arduino. 
 3. Live plotting the acquired data against time using Python and ROS (Robot Operating System).
 4. Displaying which sensors were active on an LED screen. 
+
+In addition, he was responsible for writing the testing plan and developing background knowledge through the literature review and ISO Standards. 
 
 Individual Impact
 Matthew was responsible for the development of the physical enclosure for FASDAQ as well as the development of the initial integrated printed circuit board. Matthew accomplished the following:
@@ -228,7 +231,6 @@ James was responsible for the development of a new
 1. 
 2.
 
-5.3:
 Upon assigning goals, the FASDAQ sub-team took into account each of the members previous relevant experiences and what they personally were looking to get out of the year. There were certain goals that were simply too much to accomplish for the amount of time available and experience of the team members. The sub-team came to a unanimously agreed upon set of goals that could be accomplished within the semester:
 
 A single PC utilizing ROS was available to the team. Because of Christian's academic and professional software experiences, he was designated as the member in charge of writing the software that would accomplish the processes previously mentioned. 
@@ -237,15 +239,30 @@ Because of Matthew’s work, the team was able to demonstrate the full FASDAQ sy
 
 Because of James'
 
-It was important 
 
 Additionally, the sub-team consistently looked to what the team as a whole needed throughout the year. As anticipated, there were certain times where other teams needed extra hands in order to accomplish more time restricted tasks. 
 
-5.4:
+The team as a whole moved from tech readiness levels as outlined at NASA to a Gantt Chart. The team communicated over slack through organization leaders: Max Faulkner & Matthew Post. The individual timeline was left to individual subsystems. Github Projects was utilized for long term tasking outlining, but each of the members typically worked at their own pace. The individual goals were not entirely co-dependent. Meeting by meeting updates were given where most decisions were made. 
 
-5.5:
+I think the team would operate much more efficiently through GitHub. Unlike WordPress, GitHub has the capability to handle a team of the Motorsports team size. GitHub Project Management is worth exploring. Everything can be done on a single platform and can be accessed by multiple team members at a time. 
+
+FASDAQ emphasize the importance of documentation. In order to save time through team iterations, documentation must become the primary objective. The Motorsports subsystem spent over a full semester on last year's vehicle design. This time could be significantly cut down with the implementation of strong documentation. 
 
 # Recommendations for Future Work #
+As mentioned previously, the main places where the subsystem can improve:
+
+- Customization of GPS Sampling Frequency to meet 8 Hz Threshold
+- Enable Wifi
+- Implementation of Kalman Filter to Increase Measurement Accuracy
+- Additional Sensors to Provide Remaining Measurements:
+  - Steering-Wheel Angle
+  - Steering-Wheel Torque
+  - Brake Line Pressure
+  - Brake Disc Temperature
+  - Tire Temperature
+  - Suspension Movement
+- Further testing with Formula Hybrid vehicle and remaining tests: Steady-State Cornering & Fishhook.
+
 ### Physical Enclosure Recommendations:
 After completing the first iteration of the physical enclosure of FASDAQ there have been a handful of issues with the design that have been identified and are recommended be fixed in future iterations.
 
