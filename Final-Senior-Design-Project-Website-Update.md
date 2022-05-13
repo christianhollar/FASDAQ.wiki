@@ -101,8 +101,24 @@ The two tests with specifications, Straight-Line Braking and Straight-Line Accel
 
 
 # Broader Impacts #
-Here Matt
-
+When considering the eight major broader impacts as outlined throughout the year in ME 497 & ME 498 we have concluded that FASDAQ has the following relevant impact in the types of impact listed below.
+### Health
+Not Applicable.
+### Safety
+In the context of safety impacts, FASDAQ allows for the gathering of data to probe the vehicles performance to ensure that driving the vehicle does not produce any anomalous data that exceeds recommended ISO parameters that would put the driver at risk. Specifically, FASDAQ has the capability to be configured to identify the vehicle would reach any dangerous scenarios such as potentially high roll over angles or exceeding the recommended speed for a given turn on a track. 
+### Welfare
+In the context of welfare impacts, FASDAQ is completely open source as such newer teams would be able to replicate the system allowing for the development of data acquisition systems for beginning teams. This improves the welfare of Formula Hybrid style racing as it allows for younger teams to develop validation tools such that those teams would be able to follow a disciplined engineering process more closely. 
+### Global
+Not Applicable.
+### Cultural:
+In the context of cultural impacts, FASDAQ furthers a thematic shift in the Lafayette motorsports endeavor in which the endeavor is moving towards following a disciplined engineering process rather than throwing together a car and “hoping it works.” FASDAQ is crucial to this thematic shift in that as a data acquisition system, the system will act as a validation tool for engineering designs in order to determine if the system reaches pre-identified design metrics and constraints. Specifically in the context of Lafayette motorsports, this impact will be most influential in ensuring that the vehicle is fully functional prior to competition which will better prepare team members for technical inspections and racing challenges. 
+### Social:
+In the context of social impacts, FASDAQ is a unique subsystem in that it expands the definition of what it means to be a part of a racing organization. FASDAQ expands the opportunities for members of varying experience and backgrounds to get involved with the Lafayette motorsports endeavor. Where in previous years, the Lafayette Formula Hybrid program has had the perception of only being accessible to those who enjoy mechanical design and assembly, the development of FASDAQ as a data acquisition software allows potential members interested in software design, data analysis, and system modeling to find a subsystem to call home. As such, the development of FASDAQ is impactful in the potential to increase the potential diversity and accessibility of potential new members. 
+### Environmental:
+In the context of environmental impacts, FASDAQ has the capability to add additional sensors to record information on metrics that negatively impact the environment. Due to the configurable modular nature of FASDAQ, specific data streams and math channels can be easily added in order to measure metrics that may be harming the environment allowing future teams to refine designs to be more environmentally friendly.
+### Economic:
+In the context of economic impacts, FASDAQ facilitates the ability to perform more streamlined testing procedures saving the organization money and time. In developing testing procedures that follow ISO standards, FASDAQ has streamlined such that the organization will have to spend less time in testing trying to identify what to properly test. This will result in saving money by not having to perform testing on multiple days if conditions allow in turn saving additional cost by not having to rent multiple trucks to transport the vehicle. Additionally, in constructing a data acquisition system as a validation tool the organization will save additional costs associated with identifying major issues prior close to competition date that require pricey redesigns and rush orders of parts from vendors. 
+	
 
 # Project and Team Organization #
 
