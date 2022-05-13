@@ -43,11 +43,22 @@ Functional Requirements:
 
 # Prototyping and Testing #
 
+During the testing period, the FASDAQ subsystem did not have access to the Formula Hybrid vehicle as it was at competition. Because of this, testing was completed with a passenger vehicle. The team decided the only tests that could be performed safely in a passenger vehicle were: Acceleration 0 - Top Speed, Stopping Distance at Straight-Line Braking Test, & Single Lane Change. These tests were performed on various highways surrounding Easton, Pennsylvania. The Acceleration 0 - Top Speed took place on a reasonably straight and level on-ramp. The Stopping Distance at Straight-Line Braking Test took place on a reasonably straight and level off-ramp. The single lane change took place on a straight and level section of the highway. 
+
+The following plots show the collected data from our prototype tests:
+
 Brake Test:
 ![StopPoster](https://user-images.githubusercontent.com/79064222/168227213-7f0abfa8-2c99-4407-b4f9-40b1cb3416fe.jpg)
 
 Acceleration Test:
 ![StartPoster](https://user-images.githubusercontent.com/79064222/168227226-a555bc6c-c1d7-488d-9e3f-d8519cc48b90.jpg)
+
+Double Lane Change Test:
+
+
+
+No sub-system integration took place for these tests. However, the CARSIM subsystem has generated theoretical data for the previously mentioned tests.
+
 
 
 # Broader Impacts #
