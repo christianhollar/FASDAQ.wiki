@@ -310,39 +310,39 @@ Included Information:
 4. Sensor Measurements
 5. Relevant Topics & Perspectives
 
-- [AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/IMU-ROS-Tutorial)  
-- [GPS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-ROS-Arduino-Tutorial)  
-- [LIDAR Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-ROS-Tutorial)
-- [String Potentiometer Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-Pot-ROS-Tutorial)
+- [AOS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/AOS-Tutorial)  
+- [GPS Tutorial](https://github.com/christianhollar/FASDAQ/wiki/GPS-Tutorial)  
+- [LIDAR Tutorial](https://github.com/christianhollar/FASDAQ/wiki/LIDAR-Tutorial)
+- [String Potentiometer Tutorial](https://github.com/christianhollar/FASDAQ/wiki/String-Potentiometer-Tutorial)
 
 Measurements & Derivation Key:
-
-- 
+- [Measurements & Derivations](https://github.com/christianhollar/FASDAQ/wiki/Measurements-&-Topics#current-measurements)
 
 
 ROS Tutorials:
 
 Included Information:
 1. Purpose of ROS Specific Structures
-2. Implementation Guides
-3.
-4.
+2. FASDAQ Solutions
+3. Implementation Guides
  
 - [Launch File Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Launch-File-Tutorial)
 - [Custom Messages](https://github.com/christianhollar/FASDAQ/wiki/Custom-Messages-ROS)
-- [Topics]()
+- [Topics](https://github.com/christianhollar/FASDAQ/wiki/Measurements-&-Topics#topics)
 
 Linux Tutorials:
 
 Included Information: 
 
-- [Udev Rules Tutorial]()
-- [Misc. Linux Commands]()
+- [Udev Rules Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Udev-Rules-Tutorial)
+- [Misc. Linux Commands](https://github.com/christianhollar/FASDAQ/wiki/Misc.-Linux-Commands)
 
 #### Useful Resources ####
-- [First Day on the Job]()
-- [Git Tutorial]()
-- [Testing Deliverable]()
+- [First Day on the Job](https://github.com/christianhollar/FASDAQ/wiki/First-Day-on-the-Job)
+- [Git Tutorial](https://github.com/christianhollar/FASDAQ/wiki/Git-Tutorial)
+- [Testing Deliverable](https://github.com/christianhollar/FASDAQ/wiki/Testing-Deliverable-(Under-Construction))
 
 Software/Hardware to Avoid
-
+- If it all possible, maintain the current structure. With the Motorsports Club being composed of mainly mechanical engineers, it is most likely the students working on this will not have in depth coding experience. Therefore, Python should be prioritized over C++ due to the shear simplicity of the language. Arduino is mandatory for sensor integration so there isn't any flexibility there. 
+- When using ROS, avoid interfacing multiple sensors in the same publisher node. The sampling frequency will be limited to the slower sensor. One Sensor = One Arduino = One Publisher Node. 
+- If at all possible, only run ROS/Linux/FASDAQ on a ThinkPad or Meerkat. The team attempted to run both Linux and ROS on personal laptops through use of virtual machines, and it was difficult to work effectively as it was generally a choppy experience. 
