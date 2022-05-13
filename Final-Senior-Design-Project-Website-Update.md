@@ -14,7 +14,11 @@ Constraints:
 - CPU: Meerkat System - 76
 - Current Testing Environment: Public Roads
 
-Applicable Key Measurements (GPS & AOS)
+
+
+# Solution Space #
+
+Measurement Specifications (GPS & AOS)
 - Longitudinal & Lateral Velocity
 - Longitudinal & Lateral Acceleration
 - Sideslip Angle
@@ -22,7 +26,7 @@ Applicable Key Measurements (GPS & AOS)
 - Roll, Pitch, & Yaw Velocity
 
 Future Test Track Required Metrics:
-- Smooth, Clean, Dry, and Uniform Paved Road Surface
+- Smooth, Clean, Dry, and Uniform Paved Road Surface (Yes/No)
 - Gradient Shall Not Exceed 2% 
 - Recommended Gradient (1.5%)
 - Wind Velocity Shall Not Exceed 5 m/s
@@ -39,6 +43,7 @@ Future Tire Required Metrics:
 | Yaw Velocity | ± 5 \Degree /s Mean Value|
 | t<sub>1</sub> to t<sub>ss</sub> | ±1 km/h Mean Value|
 | t<sub>ss</sub> to t<sub>2</sub> | ±1 km/h Mean Value|
+- No Major Steering Corrections
 
 | Double Lane Change | Successful Bound |
 | :----------------: | :--------------: |
@@ -63,10 +68,6 @@ Future Tire Required Metrics:
 | Longitudinal Acceleration | ± 3 m/s^2 Mean Value|
 
 - No Major Steering Corrections
-
-# Solution Space #
-
-
 
 # Prototyping and Testing #
 
