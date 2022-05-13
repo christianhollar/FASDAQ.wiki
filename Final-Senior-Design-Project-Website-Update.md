@@ -6,32 +6,53 @@ The problems with the SCADA subsystem included: slow operating speed, unnecessar
 
 Functional Requirements:
 
-| Steady-State Cornering Specifications | Successful Bound |
-| :-----------------------------------: | :--------------: |
-| Turn Radius Deviation | ± 2% or 2 m |
-| Lateral Acceleration | ± 5% |
-| Longitudinal Velocity | ± 3% |
+Constraints:
+- Passenger Vehicle
+- Available Sensors: GPS & AOS
+- ROS (Robotics Operating System) & Linux
+- Languages: Arduino, C, Python
+- CPU: Meerkat System - 76
+- Current Testing Environment: Public Roads
 
-| Measurements & Maximum "Overall" Error | Successful Bound |
-| :------------------------------------: | :--------------: |
-| Longitudinal Velocity |
-| Lateral Acceleration |
-| Steering-Wheel Angle |
-| Yaw Velocity |
-| Lateral Velocity |
-| Longitudinal Acceleration |
-| Vehicle Roll Angle |
-| Front Steer Angle |
-| Rear Steer Angle |
+Applicable Key Measurements (GPS & AOS)
+- Longitudinal & Lateral Velocity
+- Longitudinal & Lateral Acceleration
+- Sideslip Angle
+- Yaw & Pitch Angle
+- Roll, Pitch, & Yaw Velocity
 
+Future Test Track Required Metrics:
+- Smooth, Clean, Dry, and Uniform Paved Road Surface
+- Gradient Shall Not Exceed 2% 
+- Recommended Gradient (1.5%)
+- Wind Velocity Shall Not Exceed 5 m/s
+
+Future Tire Required Metrics:
+- Run at least 150 km on test vehicle.
+- Tread depth of at least 90% original value.
+- Pressure specified by manufacturer.
+ 
+| Acceleration 0 - Top Speed Specifications | 
+| --------------------------------- |
+| Longitudinal Velocity | ± 1 km/h |
+| Mean Lateral Acceleration | ± 3 m/s^2 |
+| Yaw Velocity | ± 5 \Degree /s |
+| t<sub>1<//sub> to t<sub>ss<//sub> | ±1 km/h |
+| t<sub>ss<//sub> to t<sub>2<//sub> | ±1 km/h |
+
+| Double Lane Change | 
+| --------------------------------- |
+|
 
 | Fishhook Specifications | 
 | --------------------------------- |
 |
 
-| Acceleration 0 - Top Speed Specifications | 
-| --------------------------------- |
-|
+| Steady-State Cornering Specifications | Successful Bound |
+| :-----------------------------------: | :--------------: |
+| Turn Radius Deviation | ± 2% |
+| Lateral Acceleration | ± 5% |
+| Longitudinal Velocity | ± 3% |
 
 | Stopping Distance at Straight-Line Braking Specifications | 
 | --------------------------------- |
