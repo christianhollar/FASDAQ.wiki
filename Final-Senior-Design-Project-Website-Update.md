@@ -124,14 +124,14 @@ Strengths of Subsystem:
 - Remote Accessibility
 
 Strengths of Test Plan:
-- Proof of Operational Data Acquisition System
-- Demonstration of 
+- ISO Standards & NHTSA Referenced
+- Proof of Operational Data Acquisition System 
+  - Including Functional Requirements, Objectives, Metrics, & Constraints
+- Proof of Value for Motorsports Team & Similarity to Actual Competition
 - Automatic Data Post Processing Included
+- Safe Operation
 
-Weaknesses:
-- Passenger Vehicle
-- Missing Steady State Cornering/Fishhook Test
-- AOS Accuracy
+Weaknesses of Subsystem:
 - Missing String Potentiometers
 - Missing Data Streams (Non-Scoped Sensors)
   - Steering-Wheel Angle
@@ -140,6 +140,11 @@ Weaknesses:
   - Brake Disc Temperature
   - Suspension Movement
 - Incomplete PCB 
+
+Weaknesses of Test Plan:
+- Passenger Vehicle
+- Missing Steady State Cornering/Fishhook Test
+- AOS Accuracy
 - Completed With ThinkPad Laptop
   - Meerkat is not operational until Wifi is setup. Monitor is not accessible on vehicle. Remote laptop will need to launch designated launch file which requires simultaneous/mutual Wifi connection. 
 
