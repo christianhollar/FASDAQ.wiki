@@ -33,30 +33,36 @@ Future Tire Required Metrics:
 - Pressure specified by manufacturer.
  
 | Acceleration 0 - Top Speed Specifications | Successful Bound |
-| ----------------------------------------- | :--------------: |
-| Longitudinal Velocity | ± 1 km/h |
-| Mean Lateral Acceleration | ± 3 m/s^2 |
-| Yaw Velocity | ± 5 \Degree /s |
-| t<sub>1</sub> to t<sub>ss</sub> | ±1 km/h |
-| t<sub>ss</sub> to t<sub>2</sub> | ±1 km/h |
+| ----------------------------------------: | :--------------: |
+| Initial Longitudinal Velocity | ± 1 km/h Nominal Value| 
+| Lateral Acceleration | ± 3 m/s^2 Mean Value|
+| Yaw Velocity | ± 5 \Degree /s Mean Value|
+| t<sub>1</sub> to t<sub>ss</sub> | ±1 km/h Mean Value|
+| t<sub>ss</sub> to t<sub>2</sub> | ±1 km/h Mean Value|
 
-| Double Lane Change | 
-| --------------------------------- |
-|
+| Double Lane Change | Successful Bound |
+| :----------------: | :--------------: |
+| Track Length | 125 m |
 
-| Fishhook Specifications | 
-| --------------------------------- |
-|
+| Fishhook Nominal Load (Yes/No) Specifications | 
+| :-------------------------------------------: |
+| Overall Handwheel Position at 0.3g |
+| Two Wheel Lift|
+| Rim to Pavement Contact |
+| Tire Debeading |
 
 | Steady-State Cornering Specifications | Successful Bound |
 | :-----------------------------------: | :--------------: |
-| Turn Radius Deviation | ± 2% |
-| Lateral Acceleration | ± 5% |
-| Longitudinal Velocity | ± 3% |
+| Turn Radius Deviation | ± 2% nominal Value |
+| Lateral Acceleration | ± 5% Mean Value |
+| Longitudinal Velocity | ± 3% Mean Value |
 
 | Stopping Distance at Straight-Line Braking Specifications | 
 | --------------------------------- |
-|
+| Vehicle Velocity | ± 2 km/h Nominal Value| 
+| Longitudinal Acceleration | ± 3 m/s^2 Mean Value|
+
+- No Major Steering Corrections
 
 # Solution Space #
 
