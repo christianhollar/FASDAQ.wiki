@@ -114,8 +114,8 @@ Testing Specifications:
 - Stopping Distance at Straight-Line Braking with ABS Test Design:
   - The autocross event references braking as a factor under evaluation. The industry standard braking evaluation examination, according to ISO 21994, is this specific test.
 
-| Stopping Distance at Straight-Line Braking Specifications | 
-| --------------------------------- |
+| Stopping Distance at Straight-Line Braking Specifications | Successful Bound |
+| :-------------------------------------------------------: | :--------------: |
 | Vehicle Velocity | ± 2 km/h Nominal Value| 
 | Longitudinal Acceleration | ± 3 m/s^2 Mean Value|
 
